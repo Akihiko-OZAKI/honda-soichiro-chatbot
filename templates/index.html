@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本田宗一郎に聞け - 経営相談室</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-user-tie"></i> Ask Soichiro HONDA - Business Consultation</h1>
+            <p>AI trained on Honda Soichiro's "One Day One Story" wisdom answers your business questions</p>
+            <div class="confidence-notice" id="confidenceNotice" style="display: none;">
+                <i class="fas fa-exclamation-triangle"></i>
+                <span>⚠️ 注意: 回答の信頼度が低い可能性があります</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="chat-section">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <i class="fas fa-user-tie"></i>
+                            <div class="message-text">
+                                Hello! I'm an AI assistant trained on Honda Soichiro's "One Day One Story".<br>
+                                Ask me anything about business philosophy, leadership, innovation, and human development.<br>
+                                Examples: "Tell me about Honda's business philosophy" / "What can we learn from failure?" / 
+                                "本田宗一郎さんの経営哲学について教えて" / "失敗から学ぶことについて何かありますか？"
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chat-input">
+                    <input type="text" id="chatInput" placeholder="Ask your question... / 質問を入力してください..." maxlength="1000">
+                    <button id="sendBtn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html> 
